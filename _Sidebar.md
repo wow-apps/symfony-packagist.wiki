@@ -1,1 +1,1 @@
-[![SensioLabsInsight](https://insight.sensiolabs.com/projects/9e427ba8-ceee-47a4-aeef-a788b9875064/big.png)](https://insight.sensiolabs.com/projects/9e427ba8-ceee-47a4-aeef-a788b9875064)
+[![SensioLabsInsight](https://insight.sensiolabs.com/projects/7e053a09-3bd3-4e6d-8a7b-ae12de1eaada/big.png)](https://insight.sensiolabs.com/projects/7e053a09-3bd3-4e6d-8a7b-ae12de1eaada)
