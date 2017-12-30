@@ -2,7 +2,7 @@
 
 # Documentation
 
-* [Installation](https://github.com/wow-apps/symfony-packagist/wiki/1_Installation)
+* [Installation](https://github.com/wow-apps/symfony-packagist/wiki/1.-Installation)
 * [Commands](https://github.com/wow-apps/symfony-packagist/wiki/2.-Commands)
 * [Using Packagist API Bundle](https://github.com/wow-apps/symfony-packagist/wiki/3.-Using-Packagist-API-Bundle)
 
